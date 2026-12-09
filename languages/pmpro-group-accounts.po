@@ -2,20 +2,20 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Group Accounts Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Group Accounts Add On 1.6.3\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T16:24:08+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T16:04:45+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Group Accounts Add On 1.6.4\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-group-accounts\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: pmpro-group-accounts.php
+#: pmpro-group-accounts.php:3
 msgid "Paid Memberships Pro - Group Accounts Add On"
 msgstr ""
 
@@ -29,14 +29,14 @@ msgstr ""
 
 #. Author of the plugin
 #: includes/admin.php:46
-#: pmpro-group-accounts.php
 #: includes/admin.php:67
 #: includes/admin.php:71
+#: pmpro-group-accounts.php:7
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-group-accounts.php
+#: pmpro-group-accounts.php:8
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
@@ -65,9 +65,9 @@ msgstr ""
 #: includes/children.php:36
 #: includes/children.php:208
 #: includes/children.php:211
-#: includes/manage-group-page.php:204
 #: includes/children.php:40
 #: includes/children.php:215
+#: includes/manage-group-page.php:204
 #: includes/manage-group-page.php:208
 #: includes/manage-group-page.php:185
 msgid "Invalid group code."
@@ -78,27 +78,28 @@ msgid "You have applied the following group code"
 msgstr ""
 
 #: includes/children.php:77
-#: includes/admin.php:90
 #: includes/children.php:97
-#: includes/edit-user.php:45
-#: includes/admin.php:168
-#: includes/edit-user.php:44
-#: includes/admin.php:177
 #: includes/children.php:100
-#: includes/edit-member.php:86
 #: includes/children.php:101
+#: includes/children.php:105
+#: includes/admin.php:90
+#: includes/admin.php:168
+#: includes/admin.php:177
+#: includes/admin.php:198
+#: includes/admin.php:202
+#: includes/edit-user.php:45
+#: includes/edit-user.php:44
+#: includes/edit-member.php:86
+#: includes/edit-member.php:104
+#: includes/edit-member.php:108
 #: includes/manage-group-page.php:608
 #: includes/manage-group-page.php:630
-#: classes/class-pmprogroupacct-groups-list-table.php:35
-#: includes/admin.php:198
-#: includes/edit-member.php:104
 #: includes/manage-group-page.php:631
-#: classes/class-pmprogroupacct-groups-list-table.php:38
-#: includes/admin.php:202
-#: includes/children.php:105
-#: includes/edit-member.php:108
 #: includes/manage-group-page.php:635
 #: includes/manage-group-page.php:624
+#: includes/manage-group-page.php:636
+#: classes/class-pmprogroupacct-groups-list-table.php:35
+#: classes/class-pmprogroupacct-groups-list-table.php:38
 msgid "Group Code"
 msgstr ""
 
@@ -108,6 +109,7 @@ msgstr ""
 #: includes/manage-group-page.php:798
 #: includes/manage-group-page.php:802
 #: includes/manage-group-page.php:791
+#: includes/manage-group-page.php:803
 msgid "Apply"
 msgstr ""
 
@@ -279,22 +281,22 @@ msgstr ""
 
 #: includes/edit-user.php:42
 #: includes/edit-user.php:87
-#: includes/admin.php:60
 #: includes/edit-user.php:43
 #: includes/edit-user.php:110
-#: includes/admin.php:138
 #: includes/edit-user.php:109
+#: includes/admin.php:60
+#: includes/admin.php:138
 #: includes/admin.php:137
+#: includes/admin.php:158
+#: includes/admin.php:162
 #: includes/edit-member.php:84
 #: includes/edit-member.php:155
-#: classes/class-pmprogroupacct-groups-list-table.php:32
-#: includes/admin.php:158
 #: includes/edit-member.php:102
 #: includes/edit-member.php:194
-#: classes/class-pmprogroupacct-groups-list-table.php:35
-#: includes/admin.php:162
 #: includes/edit-member.php:106
 #: includes/edit-member.php:198
+#: classes/class-pmprogroupacct-groups-list-table.php:32
+#: classes/class-pmprogroupacct-groups-list-table.php:35
 msgid "Group ID"
 msgstr ""
 
@@ -312,10 +314,10 @@ msgstr ""
 #: includes/edit-user.php:47
 #: includes/edit-user.php:46
 #: includes/edit-member.php:88
-#: classes/class-pmprogroupacct-groups-list-table.php:36
 #: includes/edit-member.php:106
-#: classes/class-pmprogroupacct-groups-list-table.php:39
 #: includes/edit-member.php:110
+#: classes/class-pmprogroupacct-groups-list-table.php:36
+#: classes/class-pmprogroupacct-groups-list-table.php:39
 msgid "Seats"
 msgstr ""
 
@@ -323,43 +325,43 @@ msgstr ""
 #: includes/edit-user.php:61
 #: includes/edit-user.php:91
 #: includes/edit-user.php:111
-#: includes/manage-group-page.php:13
-#: includes/manage-group-page.php:51
-#: includes/parents.php:356
-#: includes/admin.php:74
 #: includes/edit-user.php:48
 #: includes/edit-user.php:84
 #: includes/edit-user.php:114
 #: includes/edit-user.php:134
-#: includes/manage-group-page.php:12
-#: includes/manage-group-page.php:50
-#: includes/parents.php:395
-#: includes/admin.php:152
 #: includes/edit-user.php:47
 #: includes/edit-user.php:83
 #: includes/edit-user.php:113
 #: includes/edit-user.php:133
+#: includes/manage-group-page.php:13
+#: includes/manage-group-page.php:51
+#: includes/manage-group-page.php:12
+#: includes/manage-group-page.php:50
+#: includes/manage-group-page.php:16
+#: includes/manage-group-page.php:54
+#: includes/parents.php:356
+#: includes/parents.php:395
+#: includes/parents.php:400
+#: includes/parents.php:429
+#: includes/parents.php:432
+#: includes/parents.php:425
+#: includes/admin.php:74
+#: includes/admin.php:152
 #: includes/admin.php:161
+#: includes/admin.php:182
+#: includes/admin.php:186
 #: includes/edit-member.php:89
 #: includes/edit-member.php:129
 #: includes/edit-member.php:159
 #: includes/edit-member.php:188
-#: includes/parents.php:400
-#: includes/parents.php:429
-#: includes/parents.php:432
-#: includes/admin.php:182
 #: includes/edit-member.php:107
 #: includes/edit-member.php:148
 #: includes/edit-member.php:198
 #: includes/edit-member.php:227
-#: includes/parents.php:425
-#: includes/admin.php:186
 #: includes/edit-member.php:111
 #: includes/edit-member.php:152
 #: includes/edit-member.php:202
 #: includes/edit-member.php:231
-#: includes/manage-group-page.php:16
-#: includes/manage-group-page.php:54
 msgid "Manage Group"
 msgstr ""
 
@@ -397,15 +399,15 @@ msgid "This user has not been a member of any groups."
 msgstr ""
 
 #: includes/edit-user.php:88
-#: includes/admin.php:64
 #: includes/edit-user.php:111
-#: includes/admin.php:142
 #: includes/edit-user.php:110
+#: includes/admin.php:64
+#: includes/admin.php:142
 #: includes/admin.php:141
-#: includes/edit-member.php:156
 #: includes/admin.php:162
-#: includes/edit-member.php:195
 #: includes/admin.php:166
+#: includes/edit-member.php:156
+#: includes/edit-member.php:195
 #: includes/edit-member.php:199
 msgid "Group Owner"
 msgstr ""
@@ -414,10 +416,10 @@ msgstr ""
 #: includes/edit-user.php:113
 #: includes/edit-user.php:112
 #: includes/edit-member.php:158
-#: classes/class-pmprogroupacct-groups-list-table.php:37
 #: includes/edit-member.php:197
-#: classes/class-pmprogroupacct-groups-list-table.php:40
 #: includes/edit-member.php:201
+#: classes/class-pmprogroupacct-groups-list-table.php:37
+#: classes/class-pmprogroupacct-groups-list-table.php:40
 msgid "Status"
 msgstr ""
 
@@ -431,12 +433,12 @@ msgstr ""
 
 #: includes/emails.php:20
 #: includes/emails.php:12
-#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:89
 #: includes/emails.php:28
+#: includes/emails.php:32
+#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:89
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:91
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:93
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:96
-#: includes/emails.php:32
 msgid "!!pmprogroupacct_parent_display_name!! has invited you to !!blog_name!!"
 msgstr ""
 
@@ -506,6 +508,7 @@ msgstr ""
 #: includes/manage-group-page.php:430
 #: includes/manage-group-page.php:512
 #: includes/manage-group-page.php:578
+#: includes/manage-group-page.php:590
 msgid "Invalid nonce."
 msgstr ""
 
@@ -567,6 +570,7 @@ msgstr ""
 #: includes/manage-group-page.php:538
 #: includes/manage-group-page.php:320
 #: includes/manage-group-page.php:527
+#: includes/manage-group-page.php:532
 msgid "No level ID was passed."
 msgstr ""
 
@@ -674,19 +678,20 @@ msgid "Group Settings"
 msgstr ""
 
 #: includes/manage-group-page.php:267
-#: includes/edit-level.php:73
 #: includes/manage-group-page.php:350
-#: includes/edit-level.php:97
 #: includes/manage-group-page.php:344
 #: includes/manage-group-page.php:420
 #: includes/manage-group-page.php:434
-#: includes/edit-level.php:109
 #: includes/manage-group-page.php:604
 #: includes/manage-group-page.php:626
 #: includes/manage-group-page.php:627
-#: includes/edit-level.php:115
 #: includes/manage-group-page.php:631
 #: includes/manage-group-page.php:620
+#: includes/manage-group-page.php:632
+#: includes/edit-level.php:73
+#: includes/edit-level.php:97
+#: includes/edit-level.php:109
+#: includes/edit-level.php:115
 msgid "Total Seats"
 msgstr ""
 
@@ -700,6 +705,7 @@ msgstr ""
 #: includes/manage-group-page.php:637
 #: includes/manage-group-page.php:641
 #: includes/manage-group-page.php:630
+#: includes/manage-group-page.php:642
 msgid "Update Settings"
 msgstr ""
 
@@ -713,6 +719,7 @@ msgstr ""
 #: includes/manage-group-page.php:689
 #: includes/manage-group-page.php:693
 #: includes/manage-group-page.php:682
+#: includes/manage-group-page.php:694
 msgid "Group Members"
 msgstr ""
 
@@ -762,6 +769,10 @@ msgstr ""
 #: includes/manage-group-page.php:897
 #: includes/manage-group-page.php:1050
 #: includes/manage-group-page.php:1127
+#: includes/manage-group-page.php:880
+#: includes/manage-group-page.php:909
+#: includes/manage-group-page.php:1062
+#: includes/manage-group-page.php:1139
 msgid "Username"
 msgstr ""
 
@@ -814,6 +825,11 @@ msgstr ""
 #: includes/manage-group-page.php:1012
 #: includes/manage-group-page.php:1086
 #: includes/manage-group-page.php:1142
+#: includes/manage-group-page.php:881
+#: includes/manage-group-page.php:910
+#: includes/manage-group-page.php:1024
+#: includes/manage-group-page.php:1098
+#: includes/manage-group-page.php:1154
 msgid "Level"
 msgstr ""
 
@@ -831,6 +847,7 @@ msgstr ""
 #: includes/manage-group-page.php:729
 #: includes/manage-group-page.php:733
 #: includes/manage-group-page.php:722
+#: includes/manage-group-page.php:734
 msgid "Remove"
 msgstr ""
 
@@ -874,6 +891,8 @@ msgstr ""
 #: includes/manage-group-page.php:1045
 #: includes/manage-group-page.php:929
 #: includes/manage-group-page.php:1034
+#: includes/manage-group-page.php:941
+#: includes/manage-group-page.php:1046
 msgid "Invite New Members"
 msgstr ""
 
@@ -888,6 +907,7 @@ msgstr ""
 #: includes/manage-group-page.php:941
 #: includes/manage-group-page.php:945
 #: includes/manage-group-page.php:934
+#: includes/manage-group-page.php:946
 msgid "This group is not accepting signups."
 msgstr ""
 
@@ -906,6 +926,7 @@ msgstr ""
 #: includes/manage-group-page.php:1001
 #: includes/manage-group-page.php:1005
 #: includes/manage-group-page.php:994
+#: includes/manage-group-page.php:1006
 msgid "Invite New Members via Email"
 msgstr ""
 
@@ -920,6 +941,7 @@ msgstr ""
 #: includes/manage-group-page.php:1006
 #: includes/manage-group-page.php:1010
 #: includes/manage-group-page.php:999
+#: includes/manage-group-page.php:1011
 msgid "Email Addresses"
 msgstr ""
 
@@ -934,6 +956,7 @@ msgstr ""
 #: includes/manage-group-page.php:1008
 #: includes/manage-group-page.php:1012
 #: includes/manage-group-page.php:1001
+#: includes/manage-group-page.php:1013
 msgid "Enter one email address per line."
 msgstr ""
 
@@ -947,14 +970,14 @@ msgid "Old Members"
 msgstr ""
 
 #: includes/parents.php:33
-#: includes/admin.php:57
 #: includes/parents.php:32
+#: includes/parents.php:86
+#: includes/parents.php:90
+#: includes/admin.php:57
 #: includes/admin.php:135
 #: includes/admin.php:134
-#: includes/parents.php:86
 #: includes/admin.php:155
 #: includes/admin.php:159
-#: includes/parents.php:90
 msgid "Group Account Information"
 msgstr ""
 
@@ -965,9 +988,9 @@ msgstr ""
 #: includes/parents.php:47
 #: includes/parents.php:79
 #: includes/parents.php:101
+#: includes/parents.php:105
 #: includes/admin-groups.php:134
 #: includes/admin-groups.php:142
-#: includes/parents.php:105
 msgid "Number of Seats"
 msgstr ""
 
@@ -1074,12 +1097,12 @@ msgid "Support"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-group-accounts.php
+#: pmpro-group-accounts.php:4
 msgid "https://www.paidmembershipspro.com/add-ons/group-accounts/"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-group-accounts.php
+#: pmpro-group-accounts.php:5
 msgid "Sell group memberships where one member pays for a collection of people to access your content individually."
 msgstr ""
 
@@ -1102,12 +1125,12 @@ msgstr ""
 #: includes/admin.php:169
 #: includes/admin.php:178
 #: includes/admin.php:343
-#: classes/class-pmprogroupacct-groups-list-table.php:33
 #: includes/admin.php:199
 #: includes/admin.php:400
-#: classes/class-pmprogroupacct-groups-list-table.php:36
 #: includes/admin.php:203
 #: includes/admin.php:405
+#: classes/class-pmprogroupacct-groups-list-table.php:33
+#: classes/class-pmprogroupacct-groups-list-table.php:36
 msgid "Parent Account"
 msgstr ""
 
@@ -1303,12 +1326,12 @@ msgstr ""
 #: includes/edit-user.php:44
 #: includes/edit-user.php:43
 #: includes/edit-member.php:85
-#: classes/class-pmprogroupacct-groups-list-table.php:34
-#: includes/admin-groups.php:121
 #: includes/edit-member.php:103
-#: classes/class-pmprogroupacct-groups-list-table.php:37
-#: includes/admin-groups.php:129
 #: includes/edit-member.php:107
+#: classes/class-pmprogroupacct-groups-list-table.php:34
+#: classes/class-pmprogroupacct-groups-list-table.php:37
+#: includes/admin-groups.php:121
+#: includes/admin-groups.php:129
 msgid "Parent Level"
 msgstr ""
 
@@ -1321,21 +1344,21 @@ msgid "Group Levels"
 msgstr ""
 
 #: includes/emails.php:13
-#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:67
 #: includes/emails.php:29
+#: includes/emails.php:33
+#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:67
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:69
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:72
-#: includes/emails.php:33
 msgid "Group Accounts - Invite Member"
 msgstr ""
 
 #: includes/emails.php:14
-#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:100
 #: includes/emails.php:30
+#: includes/emails.php:34
+#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:100
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:102
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:108
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:111
-#: includes/emails.php:34
 msgid ""
 "<p>You have been invited to !!blog_name!! by !!pmprogroupacct_parent_display_name!!.</p>\n"
 "\n"
@@ -1345,11 +1368,11 @@ msgid ""
 msgstr ""
 
 #: includes/emails.php:19
-#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:78
 #: includes/emails.php:35
+#: includes/emails.php:39
+#: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:78
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:80
 #: classes/email-templates/class-pmpro-email-template-pmpro-group-accounts-invite.php:83
-#: includes/emails.php:39
 msgid "This email is sent when a group account owner completes the form to invite other users to their group via email."
 msgstr ""
 
@@ -1360,18 +1383,19 @@ msgid "Your Group Code is:"
 msgstr ""
 
 #: includes/emails.php:84
+#: includes/emails.php:99
+#: includes/emails.php:103
 #: includes/manage-group-page.php:419
 #: includes/manage-group-page.php:427
 #: includes/manage-group-page.php:502
-#: includes/emails.php:99
 #: includes/manage-group-page.php:516
 #: includes/manage-group-page.php:523
 #: includes/manage-group-page.php:923
 #: includes/manage-group-page.php:945
 #: includes/manage-group-page.php:946
-#: includes/emails.php:103
 #: includes/manage-group-page.php:950
 #: includes/manage-group-page.php:939
+#: includes/manage-group-page.php:951
 msgid "New members can use this code to join your group at no additional cost."
 msgstr ""
 
@@ -1398,6 +1422,7 @@ msgstr ""
 #: includes/manage-group-page.php:593
 #: includes/manage-group-page.php:597
 #: includes/manage-group-page.php:586
+#: includes/manage-group-page.php:598
 msgid "New group code generated."
 msgstr ""
 
@@ -1410,6 +1435,7 @@ msgstr ""
 #: includes/manage-group-page.php:614
 #: includes/manage-group-page.php:618
 #: includes/manage-group-page.php:607
+#: includes/manage-group-page.php:619
 msgid "Group Settings (Admin Only)"
 msgstr ""
 
@@ -1432,6 +1458,7 @@ msgstr ""
 #: includes/manage-group-page.php:945
 #: includes/manage-group-page.php:949
 #: includes/manage-group-page.php:938
+#: includes/manage-group-page.php:950
 #, php-format
 msgid "Your Group Code is: %s"
 msgstr ""
@@ -1446,6 +1473,7 @@ msgstr ""
 #: includes/manage-group-page.php:961
 #: includes/manage-group-page.php:965
 #: includes/manage-group-page.php:954
+#: includes/manage-group-page.php:966
 #, php-format
 msgid "For %s membership:"
 msgstr ""
@@ -1460,6 +1488,7 @@ msgstr ""
 #: includes/manage-group-page.php:979
 #: includes/manage-group-page.php:983
 #: includes/manage-group-page.php:972
+#: includes/manage-group-page.php:984
 msgid "Generate a New Group Code"
 msgstr ""
 
@@ -1473,6 +1502,7 @@ msgstr ""
 #: includes/manage-group-page.php:980
 #: includes/manage-group-page.php:984
 #: includes/manage-group-page.php:973
+#: includes/manage-group-page.php:985
 msgid "Generate a new group code to prevent new members from joining your group with the current code. Your existing group members will remain in your group. This action is permanent and cannot be reversed."
 msgstr ""
 
@@ -1486,6 +1516,7 @@ msgstr ""
 #: includes/manage-group-page.php:989
 #: includes/manage-group-page.php:993
 #: includes/manage-group-page.php:982
+#: includes/manage-group-page.php:994
 msgid "Generate New Group Code"
 msgstr ""
 
@@ -1499,6 +1530,7 @@ msgstr ""
 #: includes/manage-group-page.php:1179
 #: includes/manage-group-page.php:1183
 #: includes/manage-group-page.php:1180
+#: includes/manage-group-page.php:1192
 msgid "View Your Membership Account"
 msgstr ""
 
@@ -1584,20 +1616,20 @@ msgstr ""
 
 #: includes/admin.php:71
 #: includes/admin.php:103
-#: includes/edit-user.php:31
-#: classes/class-pmprogroupacct-member-edit-panel.php:9
-#: includes/admin-groups.php:25
 #: includes/admin.php:52
 #: includes/admin.php:53
 #: includes/admin.php:92
 #: includes/admin.php:124
 #: includes/admin.php:317
-#: includes/admin-groups.php:29
 #: includes/admin.php:56
 #: includes/admin.php:57
 #: includes/admin.php:96
 #: includes/admin.php:128
 #: includes/admin.php:321
+#: includes/edit-user.php:31
+#: classes/class-pmprogroupacct-member-edit-panel.php:9
+#: includes/admin-groups.php:25
+#: includes/admin-groups.php:29
 msgid "Group Accounts"
 msgstr ""
 
@@ -1635,6 +1667,7 @@ msgstr ""
 #: includes/manage-group-page.php:454
 #: includes/manage-group-page.php:458
 #: includes/manage-group-page.php:435
+#: includes/manage-group-page.php:522
 msgid "No available seats in this group."
 msgstr ""
 
@@ -1690,6 +1723,7 @@ msgstr ""
 #: includes/manage-group-page.php:560
 #: includes/manage-group-page.php:468
 #: includes/manage-group-page.php:549
+#: includes/manage-group-page.php:554
 msgid "Invalid level ID."
 msgstr ""
 
@@ -1710,6 +1744,7 @@ msgstr ""
 #: includes/manage-group-page.php:504
 #: includes/manage-group-page.php:508
 #: includes/manage-group-page.php:497
+#: includes/manage-group-page.php:575
 msgid "Error changing user level."
 msgstr ""
 
@@ -1731,6 +1766,7 @@ msgstr ""
 #: includes/manage-group-page.php:1051
 #: includes/manage-group-page.php:1055
 #: includes/manage-group-page.php:1044
+#: includes/manage-group-page.php:1056
 msgid "Create a New Group Member"
 msgstr ""
 
@@ -1760,6 +1796,10 @@ msgstr ""
 #: includes/manage-group-page.php:1051
 #: includes/manage-group-page.php:1073
 #: includes/manage-group-page.php:1128
+#: includes/manage-group-page.php:1063
+#: includes/manage-group-page.php:1070
+#: includes/manage-group-page.php:1085
+#: includes/manage-group-page.php:1140
 msgid "Required Field"
 msgstr ""
 
@@ -1771,6 +1811,7 @@ msgstr ""
 #: includes/manage-group-page.php:1064
 #: includes/manage-group-page.php:1068
 #: includes/manage-group-page.php:1057
+#: includes/manage-group-page.php:1069
 msgid "Email"
 msgstr ""
 
@@ -1782,6 +1823,7 @@ msgstr ""
 #: includes/manage-group-page.php:1071
 #: includes/manage-group-page.php:1075
 #: includes/manage-group-page.php:1072
+#: includes/manage-group-page.php:1084
 msgid "Password"
 msgstr ""
 
@@ -1793,6 +1835,7 @@ msgstr ""
 #: includes/manage-group-page.php:1107
 #: includes/manage-group-page.php:1111
 #: includes/manage-group-page.php:1108
+#: includes/manage-group-page.php:1120
 msgid "Create New Member"
 msgstr ""
 
@@ -1850,6 +1893,7 @@ msgstr ""
 #: includes/manage-group-page.php:887
 #: includes/manage-group-page.php:891
 #: includes/manage-group-page.php:880
+#: includes/manage-group-page.php:892
 msgid "[deleted]"
 msgstr ""
 
@@ -1992,6 +2036,7 @@ msgstr ""
 #: includes/manage-group-page.php:529
 #: includes/manage-group-page.php:533
 #: includes/manage-group-page.php:522
+#: includes/manage-group-page.php:527
 msgid "No username was passed."
 msgstr ""
 
@@ -2000,6 +2045,7 @@ msgstr ""
 #: includes/manage-group-page.php:543
 #: includes/manage-group-page.php:547
 #: includes/manage-group-page.php:536
+#: includes/manage-group-page.php:541
 msgid "Invalid user."
 msgstr ""
 
@@ -2008,6 +2054,7 @@ msgstr ""
 #: includes/manage-group-page.php:619
 #: includes/manage-group-page.php:623
 #: includes/manage-group-page.php:612
+#: includes/manage-group-page.php:624
 #, php-format
 msgid "Manage the settings for group ID %1$s managed by %2$s."
 msgstr ""
@@ -2017,6 +2064,7 @@ msgstr ""
 #: includes/manage-group-page.php:697
 #: includes/manage-group-page.php:701
 #: includes/manage-group-page.php:690
+#: includes/manage-group-page.php:702
 msgid "Show"
 msgstr ""
 
@@ -2025,6 +2073,7 @@ msgstr ""
 #: includes/manage-group-page.php:699
 #: includes/manage-group-page.php:703
 #: includes/manage-group-page.php:692
+#: includes/manage-group-page.php:704
 msgid "Show Active Members"
 msgstr ""
 
@@ -2033,6 +2082,7 @@ msgstr ""
 #: includes/manage-group-page.php:700
 #: includes/manage-group-page.php:704
 #: includes/manage-group-page.php:693
+#: includes/manage-group-page.php:705
 msgid "Show Old Members"
 msgstr ""
 
@@ -2041,6 +2091,7 @@ msgstr ""
 #: includes/manage-group-page.php:708
 #: includes/manage-group-page.php:712
 #: includes/manage-group-page.php:701
+#: includes/manage-group-page.php:713
 msgid "Search for username or email"
 msgstr ""
 
@@ -2049,6 +2100,7 @@ msgstr ""
 #: includes/manage-group-page.php:709
 #: includes/manage-group-page.php:713
 #: includes/manage-group-page.php:702
+#: includes/manage-group-page.php:714
 msgid "Search..."
 msgstr ""
 
@@ -2057,6 +2109,7 @@ msgstr ""
 #: includes/manage-group-page.php:711
 #: includes/manage-group-page.php:715
 #: includes/manage-group-page.php:704
+#: includes/manage-group-page.php:716
 msgid "Search"
 msgstr ""
 
@@ -2065,6 +2118,7 @@ msgstr ""
 #: includes/manage-group-page.php:718
 #: includes/manage-group-page.php:722
 #: includes/manage-group-page.php:711
+#: includes/manage-group-page.php:723
 msgid "There are no members to show."
 msgstr ""
 
@@ -2073,6 +2127,7 @@ msgstr ""
 #: includes/manage-group-page.php:730
 #: includes/manage-group-page.php:734
 #: includes/manage-group-page.php:723
+#: includes/manage-group-page.php:735
 msgid "Are you sure you want to remove these users from the group?"
 msgstr ""
 
@@ -2081,6 +2136,7 @@ msgstr ""
 #: includes/manage-group-page.php:742
 #: includes/manage-group-page.php:746
 #: includes/manage-group-page.php:735
+#: includes/manage-group-page.php:747
 msgid "Transfer"
 msgstr ""
 
@@ -2089,6 +2145,7 @@ msgstr ""
 #: includes/manage-group-page.php:743
 #: includes/manage-group-page.php:747
 #: includes/manage-group-page.php:736
+#: includes/manage-group-page.php:748
 msgid "Are you sure you want to transfer these users to another group?"
 msgstr ""
 
@@ -2101,6 +2158,7 @@ msgstr ""
 #: includes/manage-group-page.php:752
 #: includes/manage-group-page.php:756
 #: includes/manage-group-page.php:745
+#: includes/manage-group-page.php:757
 msgid "Restore"
 msgstr ""
 
@@ -2109,6 +2167,7 @@ msgstr ""
 #: includes/manage-group-page.php:753
 #: includes/manage-group-page.php:757
 #: includes/manage-group-page.php:746
+#: includes/manage-group-page.php:758
 msgid "Are you sure you want to restore these users to the group?"
 msgstr ""
 
@@ -2117,6 +2176,7 @@ msgstr ""
 #: includes/manage-group-page.php:764
 #: includes/manage-group-page.php:768
 #: includes/manage-group-page.php:757
+#: includes/manage-group-page.php:769
 msgid "Select bulk action"
 msgstr ""
 
@@ -2125,6 +2185,7 @@ msgstr ""
 #: includes/manage-group-page.php:766
 #: includes/manage-group-page.php:770
 #: includes/manage-group-page.php:759
+#: includes/manage-group-page.php:771
 msgid "Bulk actions"
 msgstr ""
 
@@ -2133,6 +2194,7 @@ msgstr ""
 #: includes/manage-group-page.php:863
 #: includes/manage-group-page.php:867
 #: includes/manage-group-page.php:856
+#: includes/manage-group-page.php:868
 #, php-format
 msgid "Showing %d - %d of %d members"
 msgstr ""
@@ -2142,6 +2204,7 @@ msgstr ""
 #: includes/manage-group-page.php:871
 #: includes/manage-group-page.php:875
 #: includes/manage-group-page.php:864
+#: includes/manage-group-page.php:876
 msgid "Select All Members"
 msgstr ""
 
@@ -2155,6 +2218,8 @@ msgstr ""
 #: includes/manage-group-page.php:910
 #: includes/manage-group-page.php:870
 #: includes/manage-group-page.php:899
+#: includes/manage-group-page.php:882
+#: includes/manage-group-page.php:911
 msgid "Joined"
 msgstr ""
 
@@ -2163,6 +2228,7 @@ msgstr ""
 #: includes/manage-group-page.php:877
 #: includes/manage-group-page.php:881
 #: includes/manage-group-page.php:870
+#: includes/manage-group-page.php:882
 msgid "Removed"
 msgstr ""
 
@@ -2171,6 +2237,7 @@ msgstr ""
 #: includes/manage-group-page.php:897
 #: includes/manage-group-page.php:901
 #: includes/manage-group-page.php:890
+#: includes/manage-group-page.php:902
 msgid "Action"
 msgstr ""
 
@@ -2179,6 +2246,7 @@ msgstr ""
 #: includes/manage-group-page.php:898
 #: includes/manage-group-page.php:902
 #: includes/manage-group-page.php:891
+#: includes/manage-group-page.php:903
 #, php-format
 msgid "Select Member %s"
 msgstr ""
@@ -2188,6 +2256,7 @@ msgstr ""
 #: includes/manage-group-page.php:1118
 #: includes/manage-group-page.php:1122
 #: includes/manage-group-page.php:1119
+#: includes/manage-group-page.php:1131
 msgid "Add Existing User to Group (Admin Only)"
 msgstr ""
 
@@ -2196,6 +2265,7 @@ msgstr ""
 #: includes/manage-group-page.php:1119
 #: includes/manage-group-page.php:1123
 #: includes/manage-group-page.php:1120
+#: includes/manage-group-page.php:1132
 msgid "This will assign a new membership level to the user which may cause their other membership levels to be removed and payment subscriptions to be terminated."
 msgstr ""
 
@@ -2204,6 +2274,7 @@ msgstr ""
 #: includes/manage-group-page.php:1163
 #: includes/manage-group-page.php:1167
 #: includes/manage-group-page.php:1164
+#: includes/manage-group-page.php:1176
 msgid "Add Existing Member"
 msgstr ""
 
@@ -2223,6 +2294,7 @@ msgstr ""
 #: includes/manage-group-page.php:551
 #: includes/manage-group-page.php:555
 #: includes/manage-group-page.php:544
+#: includes/manage-group-page.php:549
 msgid "You cannot add the group leader to the group."
 msgstr ""
 
@@ -2230,6 +2302,7 @@ msgstr ""
 #: includes/manage-group-page.php:744
 #: includes/manage-group-page.php:748
 #: includes/manage-group-page.php:737
+#: includes/manage-group-page.php:749
 msgid "Enter Group Code"
 msgstr ""
 
@@ -2330,8 +2403,8 @@ msgid "— Select a parent level —"
 msgstr ""
 
 #: includes/admin-groups.php:143
-#: includes/edit-member.php:177
 #: includes/admin-groups.php:151
+#: includes/edit-member.php:177
 #: includes/edit-member.php:181
 msgid "Create Group"
 msgstr ""
@@ -2398,9 +2471,19 @@ msgid "This user holds the %s parent level but does not have a group yet."
 msgstr ""
 
 #: includes/manage-group-page.php:1063
+#: includes/manage-group-page.php:1075
 msgid "First Name"
 msgstr ""
 
 #: includes/manage-group-page.php:1067
+#: includes/manage-group-page.php:1079
 msgid "Last Name"
+msgstr ""
+
+#: includes/manage-group-page.php:578
+msgid "Error adding user to group."
+msgstr ""
+
+#: includes/manage-group-page.php:580
+msgid "User added to group."
 msgstr ""
