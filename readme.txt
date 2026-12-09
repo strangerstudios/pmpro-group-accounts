@@ -2,8 +2,8 @@
 Contributors: strangerstudios
 Tags: paid memberships pro, pmpro, group accounts, corporate accounts, team memberships
 Requires at least: 5.4
-Tested up to: 7.1
-Stable tag: 1.6.3
+Tested up to: 7.2
+Stable tag: 1.6.4
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -27,6 +27,9 @@ This plugin allows you to sell memberships to corporate organizations, families,
 View full documentation at: https://www.paidmembershipspro.com/add-ons/group-accounts/
 
 == Changelog ==
+= 1.6.4 - 2026-12-09 =
+* BUG FIX: Fixed Add Existing Member on the Manage Group page not showing a result message or checking for an open seat, and fixed broken message markup. #104 (@dparker1005)
+
 = 1.6.3 - 2026-11-18 =
 * ENHANCEMENT: Added optional First Name and Last Name fields to the Create a New Group Member form on the Manage Group page. #101 (@dparker1005)
 * ENHANCEMENT: The `!!pmprogroupacct_group_info!!` email variable can now be used in the Approvals Add On's Application Approved email. #99 (@dparker1005)
