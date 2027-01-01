@@ -63,6 +63,25 @@ function pmprogroupacct_add_admin_menu() {
 add_action( 'admin_menu', 'pmprogroupacct_add_admin_menu' );
 
 /**
+ * Add a link to the plugin action links.
+ *
+ * @since TBD
+ *
+ * @param array $links The existing plugin action links.
+ * @return array The updated plugin action links.
+ */
+function pmprogroupacct_plugin_action_links( $links ) {
+	if ( function_exists( 'pmpro_get_edit_member_capability' ) && current_user_can( pmpro_get_edit_member_capability() ) ) {
+		$new_links = array(
+			'<a href="' . esc_url( admin_url( 'admin.php?page=pmpro-groupacct-groups' ) ) . '">' . esc_html__( 'Manage Groups', 'pmpro-group-accounts' ) . '</a>',
+		);
+		$links = array_merge( $new_links, $links );
+	}
+	return $links;
+}
+add_filter( 'plugin_action_links_' . PMPROGROUPACCT_BASENAME, 'pmprogroupacct_plugin_action_links' );
+
+/**
  * Show a message if Paid Memberships Pro is inactive or not installed.
  */
 function pmprogroupacct_required_installed() {
